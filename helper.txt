@@ -1,0 +1,15 @@
+Null Pointer Exception [500] -> user.name.toUpperCase()
+Race Condition [ERR_RACE_CONDITION] -> balance = balance - amount
+Deadlock Error [SQLSTATE[40001]] -> BEGIN; UPDATE A; UPDATE B;
+Memory Leak [HEAP_OUT_OF_MEMORY] -> arr.push(data)
+Circular Dependency [ERR_CIRCULAR_DEPENDENCY] -> A imports B, B imports A
+Stack Overflow [RangeError] -> function a(){a();}
+Connection Pool Exhaustion [Too many connections] -> db.connect()
+Zombie Process [defunct process] -> child_process.spawn()
+Serialization Failure [SERIALIZATION_ERROR] -> JSON.stringify(BigInt(1))
+Cache Stampede [CACHE_MISS_OVERLOAD] -> redis.get(key)
+Phantom Read Error [SQLSTATE[40001]] -> SELECT * FROM orders
+Event Loop Blocking [ERR_EVENT_LOOP_BLOCKED] -> while(true){}
+Distributed Lock Failure [LOCK_ACQUISITION_FAILED] -> SETNX lock_key
+Session Desynchronization [SESSION_MISMATCH] -> req.session.user = null
+Orphan Record Error [FOREIGN_KEY_CONSTRAINT_FAILED] -> DELETE parent_record
